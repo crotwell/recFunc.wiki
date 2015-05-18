@@ -1,1 +1,1 @@
-Welcome to the recfunc wiki!
+Code for the Earthscope Automated Receiver Survey
